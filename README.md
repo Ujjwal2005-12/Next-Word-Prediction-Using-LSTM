@@ -1,15 +1,17 @@
 # 🧠 Next Word Prediction using RNN
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Predicting+the+Next+Word...;Teaching+Machines+to+Understand+Language;Exploring+Deep+Learning+%26+NLP](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=27\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=750\&lines=Predicting+the+Next+Word...;Teaching+Machines+to+Understand+Language;Exploring+Deep+Learning+%26+NLP)" alt="Typing animation" />
-\</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-Keras-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Deep%20Learning-RNN-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-RNN-8B5CF6?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Domain-NLP-06B6D4?style=for-the-badge](https://img.shields.io/badge/Domain-NLP-06B6D4?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Predicting+the+Next+Word...;Teaching+Machines+to+Understand+Language;Exploring+Deep+Learning+%26+NLP" alt="Typing animation" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TensorFlow-Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow Keras" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-RNN-8B5CF6?style=for-the-badge" alt="RNN" />
+  <img src="https://img.shields.io/badge/Domain-NLP-06B6D4?style=for-the-badge" alt="NLP" />
+</p>
+
 
 ---
 
